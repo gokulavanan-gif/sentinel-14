@@ -1,0 +1,6 @@
+{
+  "name": "Project SENTINEL",
+  "description": "Autonomous SRE operations, real-time anomaly detection, dependency-graph root-cause analysis with Gemini, and controlled self-healing recovery console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
